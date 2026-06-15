@@ -1,0 +1,44 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+}
+
+h1 {
+    color: #333;
+}
+
+#question {
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+#answer {
+    padding: 10px;
+    font-size: 20px;
+}
+
+#submit {
+    padding: 10px 15px;
+    font-size: 16px;
+    margin-left: 10px;
+    background-color: #4CAF50;
+    color: white;
+}
+
+#feedback {
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+.correct {
+    color: blue;
+}
+
+.wrong {
+    color: red;
+}
+
+#score {
+    margin-top: 10px;
+    font-size: 18px;
+}
